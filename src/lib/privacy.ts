@@ -44,7 +44,7 @@ export const privacy = {
     {
       h: "Cookies",
       p: [
-        "Si aceptas las cookies, la página además carga el pixel de Meta, que mide las visitas y qué partes de la página miras y tocas. Si no aceptas, el pixel no se carga y la página funciona igual. Puedes cambiar tu decisión cuando quieras en «Preferencias de cookies», al pie de la página.",
+        "Si aceptas las cookies, la página además carga el pixel de Meta, que mide las visitas y qué partes de la página miras y tocas. Si no aceptas, el pixel no se carga y la página funciona igual. Puedes cambiar tu decisión cuando quieras en «Preferencias de cookies», al pie de la página. Aparte, Vercel (donde está alojada la página) cuenta las visitas sin cookies y sin guardar datos que te identifiquen: solo cuántas personas entran, desde qué tipo de aparato y de dónde llegan.",
       ],
     },
     {

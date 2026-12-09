@@ -4,11 +4,12 @@ import { site } from "./site";
  * Política de tratamiento de datos (Ley 1581 de 2012 y Decreto 1377 de 2013).
  * Cubre lo que recoge la web: la reserva de la llamada en Calendly. Es un
  * borrador práctico, no asesoría legal: se valida con un profesional antes de
- * lanzar anuncios. Incluye el pixel de Meta, que solo carga con consentimiento.
+ * lanzar anuncios. Incluye el pixel de Meta, que solo carga con consentimiento, y
+ * (desde el 9 dic 2026) la reserva y sus etapas que el agente le pasa a Meta cifradas.
  */
 export const privacy = {
   title: "Política de tratamiento de datos personales",
-  updated: "1 de octubre de 2026",
+  updated: "9 de diciembre de 2026",
   sections: [
     {
       h: "Quién trata tus datos",
@@ -25,19 +26,25 @@ export const privacy = {
     {
       h: "Para qué los uso",
       p: [
-        "Para contactarte sobre tu solicitud, preparar la llamada y enviarte la confirmación y el recordatorio. Nada más: no los vendo, no los cedo a terceros y no te apunto a ninguna lista sin que lo pidas.",
+        "Para contactarte sobre tu solicitud, preparar la llamada y enviarte la confirmación y el recordatorio, y para medir qué anuncios traen reservas y clientes (lo explico abajo). No los vendo y no te apunto a ninguna lista sin que lo pidas.",
       ],
     },
     {
       h: "Quién más los toca",
       p: [
-        "La agenda funciona con Calendly, que guarda la reserva por encargo mío, y la web está alojada en Vercel. Los dos tienen sus servidores fuera de Colombia. Al reservar autorizas que tus datos se guarden ahí con esta única finalidad.",
+        "La agenda funciona con Calendly, que guarda la reserva por encargo mío; la web y mi asistente de WhatsApp están alojados en Vercel, y Meta (Facebook e Instagram) recibe los datos de medición que explico abajo. Todos tienen sus servidores fuera de Colombia. Al reservar autorizas que tus datos se traten ahí con estas finalidades.",
       ],
     },
     {
-      h: "Cookies y medición de anuncios",
+      h: "Medición de anuncios",
       p: [
-        "Si aceptas las cookies, la página carga el pixel de Meta para saber qué anuncios traen visitas y reservas. Meta recibe que visitaste la página y, si reservas, que hubo una reserva. Si no aceptas, el pixel no se carga y la página funciona igual. Puedes cambiar tu decisión cuando quieras en «Preferencias de cookies», al pie de la página.",
+        "Cuando reservas, le aviso a Meta que hubo una reserva y, después, si llegaste a la llamada, si te mandé una propuesta y si contrataste, con su valor. Le mando tu correo, tu número y tu nombre cifrados (Meta no los ve escritos: solo los usa para saber si viste uno de mis anuncios), lo que respondiste en las 3 preguntas y datos técnicos de tu navegador, como la dirección IP y el clic del anuncio. Esto hace parte de la reserva, así que pasa aunque no aceptes las cookies. Si no quieres que siga pasando con tus datos, escríbeme y lo dejo de hacer.",
+      ],
+    },
+    {
+      h: "Cookies",
+      p: [
+        "Si aceptas las cookies, la página además carga el pixel de Meta, que mide las visitas y qué partes de la página miras y tocas. Si no aceptas, el pixel no se carga y la página funciona igual. Puedes cambiar tu decisión cuando quieras en «Preferencias de cookies», al pie de la página.",
       ],
     },
     {

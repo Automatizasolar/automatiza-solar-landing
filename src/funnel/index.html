@@ -218,6 +218,13 @@
   .atras{margin-top:16px;font-size:14px}
   .no-califica p:not(.pregunta){color:var(--tinta2);font-size:15.5px;margin-top:10px;text-wrap:pretty}
   .no-califica .pregunta{margin-top:0}
+  .regalo{margin-top:16px;background:var(--verde-suave);border-radius:12px;padding:16px 16px 18px}
+  .regalo-tit{font-weight:700;font-size:15.5px;line-height:1.35;color:var(--tinta)!important;margin-top:0!important}
+  .regalo ol{margin:10px 0 0 18px;display:grid;gap:8px}
+  .regalo li{font-size:14.5px;line-height:1.5;color:var(--tinta2)}
+  .regalo li b{color:var(--tinta)}
+  .no-califica .regalo-pie{font-size:13px!important;color:var(--tinta3)!important;margin-top:10px}
+  .regalo-ig{display:block;margin-top:12px;text-align:center;background:var(--papel);border:1.5px solid var(--verde);color:var(--verde);border-radius:10px;padding:12px;font-weight:700;font-size:15px;text-decoration:none}
   .calendario{position:relative;border-top:1px solid var(--borde);background:var(--papel);min-height:700px}
   .calendario iframe{display:block;width:100%;border:0;height:700px}
   .esqueleto{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;background:var(--papel);padding:40px 24px 0}
@@ -312,7 +319,7 @@
   <!-- 3 · EL VSL. Subtítulos incrustados en el propio vídeo: se entiende sin sonido.
        Para cambiar el vídeo, súbelo con otro nombre (vsl-v2.mp4): /brand/ se cachea un año. -->
   <section class="vsl-zona" id="video">
-    <p class="vsl-titulo"><b>Dame tres minutos y te enseño cómo se contesta solo</b> — funcionando, no en diapositivas</p>
+    <p class="vsl-titulo" data-seccion="El video"><b>Dame tres minutos y te enseño cómo se contesta solo</b> — funcionando, no en diapositivas</p>
     <div class="vsl" id="vsl">
       <video id="vslVideo" preload="none" playsinline controls hidden width="1920" height="1080"
              poster="/brand/video/vsl-v1-portada.jpg">
@@ -330,8 +337,8 @@
 
   <!-- CTA principal, justo después del hero -->
   <div class="cta-zona">
-    <a class="cta" href="#agenda">Reservar llamada gratis de 45 minutos</a>
-    <p class="bajo">Sin compromiso. Si veo que no le sirve a tu empresa, te lo digo en esa misma llamada.</p>
+    <a class="cta" href="#agenda" data-lugar="debajo-del-video">Reservar mi auditoría gratis</a>
+    <p class="bajo">45 minutos por videollamada, sin compromiso. Si veo que no le sirve a tu empresa, te lo digo ahí mismo.</p>
   </div>
 
   <!-- ═══ El problema, contado como se vive ═══ -->
@@ -451,7 +458,7 @@
 
   <!-- ═══ CTA intermedio ═══ -->
   <div class="cta-zona">
-    <a class="cta" href="#agenda">Quiero ver si encaja en mi empresa</a>
+    <a class="cta" href="#agenda" data-lugar="medio">Quiero mi auditoría gratis</a>
     <p class="bajo">45 minutos, gratis. Sales sabiendo si esto te sirve o no.</p>
   </div>
 
@@ -472,7 +479,7 @@
       <div>
         <h3 class="si">Trabajo contigo si</h3>
         <ul>
-          <li>Te escriben más de quince personas al día preguntando por paneles, y hoy las contestas tú entre instalaciones</li>
+          <li>Te escriben 15 personas o más a la semana preguntando por paneles, y hoy las contestas tú entre instalaciones</li>
           <li>Ya inviertes en que te escriban (anuncios, Instagram, referidos) y quieres que no se pierdan</li>
           <li>Eres el dueño o socio y decides sin pasar por un comité</li>
         </ul>
@@ -538,7 +545,7 @@
 
     <div class="flujo">
       <div class="flujo-cab">
-        <h3 id="flujoTitulo">Primero, 3 preguntas rápidas</h3>
+        <h3 id="flujoTitulo" data-seccion="Las 3 preguntas">Primero, 3 preguntas rápidas</h3>
         <p id="flujoTexto">Son 15 segundos. Así llego a la reunión con tu caso pensado.</p>
       </div>
       <div class="cuestionario" id="cuestionario" aria-live="polite">
@@ -586,6 +593,16 @@
         <div class="paso no-califica" data-paso="fuera-volumen" hidden>
           <p class="pregunta" id="preguntaFueraVolumen" tabindex="-1">Gracias por contarme</p>
           <p>Por ahora trabajo con empresas a las que les escriben 15 personas o más a la semana preguntando por paneles, por eso no te muestro el calendario. Cuando llegues a ese número, aquí voy a estar.</p>
+          <div class="regalo">
+            <p class="regalo-tit">Mientras tanto, gratis: 3 cosas que puedes dejar listas hoy en WhatsApp Business</p>
+            <ol>
+              <li><b>Mensaje de bienvenida.</b> Que quien te escribe por primera vez reciba de una vez lo que vas a preguntarle: ciudad, cuánto paga de luz y si es casa o negocio.</li>
+              <li><b>Mensaje de ausencia.</b> De noche y el fin de semana, que diga a qué hora le vas a contestar. Así no se queda hablando solo.</li>
+              <li><b>Respuestas rápidas.</b> Guarda tu respuesta a «¿cuánto vale un sistema?» con el rango de tus kits y úsala escribiendo «/».</li>
+            </ol>
+            <p class="regalo-pie">Las tres están en Herramientas para la empresa, dentro de la app de WhatsApp Business.</p>
+            <a class="regalo-ig" href="https://www.instagram.com/alejandropiedrahita.ia/" target="_blank" rel="noopener">Ver cómo lo hago en Instagram</a>
+          </div>
           <button type="button" class="enlace atras" data-volver="3">Cambiar mi respuesta</button>
         </div>
       </div>
@@ -596,7 +613,7 @@
           <div class="rejilla"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         </div>
       </div>
-      <p class="privacidad-nota">Tus datos se usan solo para esta llamada. <button class="enlace" onclick="abrePrivacidad()">Política de tratamiento de datos</button>.</p>
+      <p class="privacidad-nota">Al reservar autorizas que use tus datos para esta llamada y para medir mis anuncios en Meta, donde van cifrados. <button class="enlace" onclick="abrePrivacidad()">Política de tratamiento de datos</button>.</p>
     </div>
   </section>
 
@@ -609,13 +626,13 @@
 
 <!-- Barra de reserva: aparece cuando el hero queda atrás y se aparta al llegar a la agenda -->
 <div class="barra" id="barra">
-  <div class="txt"><b>Llamada gratis de 45 minutos</b>Sin compromiso</div>
-  <a href="#agenda">Reservar</a>
+  <div class="txt"><b>Auditoría gratis de 45 minutos</b>Sin compromiso</div>
+  <a href="#agenda" data-lugar="barra">Reservar</a>
 </div>
 
 <!-- Aviso de cookies: se decide ANTES de que cargue el pixel -->
 <div class="cookies fuera" id="cookies" role="dialog" aria-label="Cookies">
-  <p>Uso cookies para medir de qué anuncio llegan las visitas y las reservas. El pixel de Meta no se carga hasta que tú lo decidas.</p>
+  <p>Uso cookies para medir de qué anuncio llegan las visitas y qué miran en la página. El pixel de Meta no se carga hasta que tú lo decidas.</p>
   <button class="enlace" onclick="abrePrivacidad()">Más información</button>
   <button onclick="decideCookies('denied')">Solo las necesarias</button>
   <button class="si" onclick="decideCookies('granted')">Aceptar</button>
@@ -624,17 +641,19 @@
 <div class="velo" id="velo" onclick="cierraSiFuera(event)">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pol-titulo">
     <h3 id="pol-titulo">Política de tratamiento de datos personales</h3>
-    <p class="fecha">Actualizada el 1 de octubre de 2026 · Ley 1581 de 2012 y Decreto 1377 de 2013</p>
+    <p class="fecha">Actualizada el 9 de diciembre de 2026 · Ley 1581 de 2012 y Decreto 1377 de 2013</p>
     <h4>Quién trata tus datos</h4>
     <p>Alejandro Piedrahita, de Automatiza Solar, con domicilio en Medellín, Colombia. Para cualquier cuestión sobre tus datos puedes escribirme a piedrahita@automatizasolar.com o al WhatsApp +57 322 327 5495.</p>
     <h4>Qué datos recojo</h4>
     <p>Los que dejas al reservar una llamada: nombre, correo, número de WhatsApp, la web o el Instagram de tu empresa y el día y la hora que eliges.</p>
     <h4>Para qué los uso</h4>
-    <p>Para contactarte sobre tu solicitud, preparar la llamada y enviarte la confirmación y el recordatorio. Nada más: no los vendo, no los cedo a terceros y no te apunto a ninguna lista sin que lo pidas.</p>
+    <p>Para contactarte sobre tu solicitud, preparar la llamada y enviarte la confirmación y el recordatorio, y para medir qué anuncios traen reservas y clientes (lo explico abajo). No los vendo y no te apunto a ninguna lista sin que lo pidas.</p>
     <h4>Quién más los toca</h4>
-    <p>La agenda funciona con Calendly, que guarda la reserva por encargo mío, y la web está alojada en Vercel. Los dos tienen sus servidores fuera de Colombia. Al reservar autorizas que tus datos se guarden ahí con esta única finalidad.</p>
-    <h4>Cookies y medición de anuncios</h4>
-    <p>Si aceptas las cookies, la página carga el pixel de Meta para saber qué anuncios traen visitas y reservas. Meta recibe que visitaste la página y, si reservas, que hubo una reserva. Si no aceptas, el pixel no se carga y la página funciona igual. Puedes cambiar tu decisión cuando quieras en «Preferencias de cookies», al pie de la página.</p>
+    <p>La agenda funciona con Calendly, que guarda la reserva por encargo mío; la web y mi asistente de WhatsApp están alojados en Vercel, y Meta (Facebook e Instagram) recibe los datos de medición que explico abajo. Todos tienen sus servidores fuera de Colombia. Al reservar autorizas que tus datos se traten ahí con estas finalidades.</p>
+    <h4>Medición de anuncios</h4>
+    <p>Cuando reservas, le aviso a Meta que hubo una reserva y, después, si llegaste a la llamada, si te mandé una propuesta y si contrataste, con su valor. Le mando tu correo, tu número y tu nombre cifrados (Meta no los ve escritos: solo los usa para saber si viste uno de mis anuncios), lo que respondiste en las 3 preguntas y datos técnicos de tu navegador, como la dirección IP y el clic del anuncio. Esto hace parte de la reserva, así que pasa aunque no aceptes las cookies. Si no quieres que siga pasando con tus datos, escríbeme y lo dejo de hacer.</p>
+    <h4>Cookies</h4>
+    <p>Si aceptas las cookies, la página además carga el pixel de Meta, que mide las visitas y qué partes de la página miras y tocas. Si no aceptas, el pixel no se carga y la página funciona igual. Puedes cambiar tu decisión cuando quieras en «Preferencias de cookies», al pie de la página.</p>
     <h4>Cuánto tiempo los guardo</h4>
     <p>Mientras dure la conversación comercial contigo, o hasta que me pidas borrarlos.</p>
     <h4>Tus derechos</h4>
@@ -668,7 +687,7 @@ function cargaPixel(){
 function decideCookies(v){
   guardaConsent(v);
   $("cookies").classList.add("fuera");
-  if (v === "granted") cargaPixel(); else window.fbq?.("consent", "revoke");
+  if (v === "granted"){ cargaPixel(); revisaSecciones(); } else window.fbq?.("consent", "revoke");
   vigilaBarra();
 }
 function preferenciasCookies(){
@@ -735,6 +754,7 @@ function califica(){
 document.querySelectorAll("#cuestionario .opcion").forEach(b => b.addEventListener("click", () => {
   const { campo, valor } = b.dataset;
   respuestas[campo] = valor;
+  window.fbq?.("trackCustom", "RespuestaCuestionario", { campo, valor });
   if (!cuestionarioEmpezado){ cuestionarioEmpezado = true; window.fbq?.("trackCustom", "CuestionarioInicio"); }
   if ("noCalifica" in b.dataset){
     window.fbq?.("trackCustom", "NoCalifica", { [campo]: valor });
@@ -761,6 +781,31 @@ function arrancaCalendly(){
   f.src = CALENDLY + "?" + p;
 }
 
+
+/* ═══════ La reserva, también por el servidor (desde el 9 dic) ═══════
+   El pixel solo ve a quien acepta las cookies y no tiene bloqueos. Al reservar, la página le avisa a su propio
+   servidor (/api/reserva), que se lo pasa al agente de WhatsApp: el agente ya recibe la reserva de Calendly y se
+   la manda a Meta cifrada, con el mismo número de reserva que usa el pixel (Meta no la cuenta dos veces). Aquí solo
+   viaja lo técnico: el clic del anuncio (fbclid de la dirección, que no se guarda en ninguna cookie), la cookie del
+   pixel si se aceptaron las cookies, la dirección de la página, la decisión de cookies y lo que vio del video.
+   Lo dice la política de datos y la nota de debajo del calendario. */
+const FBCLID = new URLSearchParams(location.search).get("fbclid");
+const LLEGO_A_LA_PAGINA = Date.now();
+function leeCookie(n){ const m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; }
+function avisaReserva(uri){
+  if (!uri) return;
+  const c = leeConsent();
+  const datos = {
+    invitee: uri,
+    fbp: leeCookie("_fbp"),
+    fbc: leeCookie("_fbc") || (FBCLID ? "fb.1." + LLEGO_A_LA_PAGINA + "." + FBCLID : ""),
+    url: location.href.slice(0, 600),
+    cookies: c === "granted" ? "si" : c === "denied" ? "no" : "sin_decidir",
+    video: estadoVideo(),
+  };
+  fetch("/api/reserva", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(datos), keepalive: true }).catch(() => {});
+}
+
 window.addEventListener("message", e => {
   if (e.origin !== "https://calendly.com") return;
   const ev = e.data && e.data.event;
@@ -777,11 +822,41 @@ window.addEventListener("message", e => {
     window.fbq?.("track", "Schedule", estadoVideo(), uri ? { eventID: uri } : undefined);
     // La misma reserva también como CompleteRegistration: el objetivo Ventas de Meta no acepta Schedule.
     window.fbq?.("track", "CompleteRegistration", estadoVideo(), uri ? { eventID: uri } : undefined);
+    avisaReserva(uri);
   }
 });
 
+
+/* ═══════ Qué miran y qué tocan antes de reservar (desde el 9 dic) ═══════
+   Todo va al mismo pixel y solo si se aceptaron las cookies (sin pixel, window.fbq no existe).
+   SeccionVista: el título de cada sección entra en los tres cuartos de arriba de la pantalla, una vez por visita.
+   ClicBoton: cualquier botón de reservar, con el lugar de la página donde estaba.
+   DudaAbierta: cada pregunta de «Las dudas» que se abre.
+   RespuestaCuestionario: cada respuesta, para ver en qué pregunta se van.
+   PeldanoCero: el enlace del regalo para quien no califica. */
+const seccionesVistas = new Set();
+const ojo = new IntersectionObserver(entradas => entradas.forEach(e => {
+  if (!e.isIntersecting) return;
+  const nombre = e.target.dataset.seccion || e.target.textContent.trim().slice(0, 60);
+  if (seccionesVistas.has(nombre) || !window.fbq) return;
+  seccionesVistas.add(nombre);
+  window.fbq("trackCustom", "SeccionVista", { seccion: nombre, orden: seccionesVistas.size });
+}), { rootMargin: "0px 0px -25% 0px" });
+const titulos = () => document.querySelectorAll(".landing section h1, .landing section h2, #video .vsl-titulo, #flujoTitulo");
+titulos().forEach(h => ojo.observe(h));
+// Quien acepta las cookies a mitad de página: se vuelve a mirar lo que ya tiene en pantalla.
+function revisaSecciones(){ titulos().forEach(h => { ojo.unobserve(h); ojo.observe(h); }); }
+document.addEventListener("click", e => {
+  const b = e.target.closest("a.cta, .barra a");
+  if (b) window.fbq?.("trackCustom", "ClicBoton", { boton: b.textContent.trim(), lugar: b.dataset.lugar || "" });
+  if (e.target.closest(".regalo-ig")) window.fbq?.("trackCustom", "PeldanoCero", { accion: "instagram" });
+});
+
 /* ═══════ Objeciones ═══════ */
-function alternaFaq(b){ b.parentElement.classList.toggle("abierta"); }
+function alternaFaq(b){
+  const abre = b.parentElement.classList.toggle("abierta");
+  if (abre) window.fbq?.("trackCustom", "DudaAbierta", { duda: b.firstChild.textContent.trim() });
+}
 
 /* ═══════ La barra fija de reserva ═══════ */
 function vigilaBarra(){

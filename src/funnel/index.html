@@ -484,7 +484,6 @@
           <li>Te escriben clientes por WhatsApp preguntando por paneles, y hoy los contestas tú entre instalaciones</li>
           <li>Ya inviertes en que te escriban (anuncios, Instagram, referidos) y quieres que no se pierdan</li>
           <li>Tu empresa ya cierra 2 proyectos o más al mes y quieres que ninguna cotización se quede en visto</li>
-          <li>Eres el dueño, o el que decide está en la reunión contigo</li>
         </ul>
       </div>
       <div>
@@ -541,8 +540,8 @@
   </section>
 
   <!-- 5 + 6 · CUESTIONARIO, FORMULARIO Y CALENDARIO EN EL MISMO FLUJO: 4 preguntas (desde el 10 dic). El
-       Calendly se abre a empresas solares con 1 año o más y 2 o más proyectos al mes; si decide con un socio
-       u otra persona, antes se compromete a que esa persona esté en la reunión. -->
+       Calendly se abre a empresas solares con 1 año o más y 2 o más proyectos al mes; la pregunta de quién
+       decide no bloquea: si es con un socio, se cuadra una segunda reunión. -->
   <section class="seccion" id="agenda">
     <span class="eyebrow">El último paso</span>
     <h2>Mañana a las 10:47 vuelve a pasar</h2>
@@ -599,12 +598,6 @@
             <button type="button" class="opcion" data-campo="decide" data-valor="otra_persona">Lo decide otra persona</button>
           </div>
           <button type="button" class="enlace atras" data-volver="3">← Atrás</button>
-        </div>
-        <div class="paso" data-paso="decisor" hidden>
-          <p class="pregunta" id="preguntaDecisor" tabindex="-1">Una cosa antes del calendario</p>
-          <p id="textoDecisor">En la reunión vemos tu caso y se decide, así que elige una hora en la que tu socio también pueda conectarse. Si falta quien decide, la movemos para otro día.</p>
-          <button type="button" class="opcion" id="botonDecisor">Listo, vamos a estar los dos</button>
-          <button type="button" class="enlace atras" data-volver="4">← Atrás</button>
         </div>
         <div class="paso no-califica" data-paso="fuera" hidden>
           <p class="pregunta" id="preguntaFuera" tabindex="-1">Gracias por contarme</p>
@@ -760,7 +753,8 @@ vslVideo.addEventListener("ended", () => {
    · 1 qué vende: solo empresas solares (igual que antes).
    · 2 años vendiendo: «menos de 1» no ve el calendario.
    · 3 proyectos o pedidos al mes: «0 a 1» no ve el calendario.
-   · 4 quién decide: si es con un socio u otra persona, antes de abrir el calendario se compromete a que esté.
+   · 4 quién decide: cualquier respuesta abre el calendario. Si decide con un socio u otra persona, la respuesta
+     llega con la reserva y se cuadra una segunda reunión con quien decide (su decisión del 10 dic, noche).
    Quien no pasa ve el regalo (3 cosas de WhatsApp Business) y el enlace a Instagram.
    Las respuestas viajan escondidas a Calendly en los campos de seguimiento (utm_content "cuestionario",
    utm_term "vende:…;anos:…;proyectos:…;decide:…"), llegan con la reserva y el agente de WhatsApp las lee.
@@ -793,20 +787,8 @@ document.querySelectorAll("#cuestionario .opcion[data-campo]").forEach(b => b.ad
   else if (campo === "vende") muestraPaso(2);
   else if (campo === "anos") muestraPaso(3);
   else if (campo === "proyectos") muestraPaso(4);
-  else if (valor === "yo") califica();
-  else {
-    const socio = valor === "con_socio";
-    $("textoDecisor").textContent = socio
-      ? "En la reunión vemos tu caso y se decide, así que elige una hora en la que tu socio también pueda conectarse. Si falta quien decide, la movemos para otro día."
-      : "En la reunión vemos tu caso y se decide, así que elige una hora en la que la persona que decide también pueda conectarse. Si falta, la movemos para otro día.";
-    $("botonDecisor").textContent = socio ? "Listo, vamos a estar los dos" : "Listo, va a estar";
-    muestraPaso("decisor");
-  }
+  else califica();
 }));
-$("botonDecisor").addEventListener("click", () => {
-  window.fbq?.("trackCustom", "DecisorConfirmado", { decide: respuestas.decide });
-  califica();
-});
 document.querySelectorAll("#cuestionario [data-volver]").forEach(b => b.addEventListener("click", () => muestraPaso(b.dataset.volver)));
 
 /* ═══════ Calendly: formulario y calendario en el mismo flujo ═══════

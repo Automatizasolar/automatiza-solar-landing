@@ -198,7 +198,7 @@
   .flujo-cab{padding:22px 22px 14px}
   .flujo-cab h3{font-size:21px;font-weight:800;letter-spacing:-.02em}
   .flujo-cab p{color:var(--tinta2);font-size:14px;margin-top:5px;line-height:1.5}
-  /* El cuestionario va antes del calendario: solo a quien vende paneles y recibe 15 consultas o más a la semana se le muestra el Calendly */
+  /* El cuestionario va antes del calendario: solo a quien vende paneles se le muestra el Calendly */
   .cuestionario{border-top:1px solid var(--borde);padding:20px 22px 24px}
   .cuestionario[hidden],.paso[hidden],.calendario[hidden]{display:none}
   .paso-num{font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--tinta3)}
@@ -481,7 +481,7 @@
       <div>
         <h3 class="si">Trabajo contigo si</h3>
         <ul>
-          <li>Te escriben 15 personas o más a la semana preguntando por paneles, y hoy las contestas tú entre instalaciones</li>
+          <li>Te escriben clientes por WhatsApp preguntando por paneles, y hoy los contestas tú entre instalaciones</li>
           <li>Ya inviertes en que te escriban (anuncios, Instagram, referidos) y quieres que no se pierdan</li>
           <li>Eres el dueño o socio y decides sin pasar por un comité</li>
         </ul>
@@ -539,7 +539,7 @@
   </section>
 
   <!-- 5 + 6 · CUESTIONARIO, FORMULARIO Y CALENDARIO EN EL MISMO FLUJO: 3 preguntas, y a quien vende
-       paneles y recibe 15 consultas o más a la semana se le abre el Calendly, que pide los datos y reserva -->
+       paneles se le abre el Calendly, que pide los datos y reserva -->
   <section class="seccion" id="agenda">
     <span class="eyebrow">El último paso</span>
     <h2>Mañana a las 10:47 vuelve a pasar</h2>
@@ -580,8 +580,8 @@
           <div class="avance"><i style="width:100%"></i></div>
           <p class="pregunta" id="pregunta3" tabindex="-1">Más o menos, ¿cuántas personas te escriben por WhatsApp preguntando por paneles en una semana?</p>
           <div class="opciones" role="group" aria-labelledby="pregunta3">
-            <button type="button" class="opcion" data-campo="volumen" data-valor="menos_15" data-no-califica>Menos de 15</button>
-            <button type="button" class="opcion" data-campo="volumen" data-valor="15_30">15 a 30</button>
+            <button type="button" class="opcion" data-campo="volumen" data-valor="menos_10">Menos de 10</button>
+            <button type="button" class="opcion" data-campo="volumen" data-valor="10_30">10 a 30</button>
             <button type="button" class="opcion" data-campo="volumen" data-valor="30_100">30 a 100</button>
             <button type="button" class="opcion" data-campo="volumen" data-valor="mas_100">Más de 100</button>
           </div>
@@ -592,6 +592,8 @@
           <p>Por ahora trabajo solo con empresas que venden paneles solares, por eso no te muestro el calendario. Si eso cambia, aquí voy a estar.</p>
           <button type="button" class="enlace atras" data-volver="1">Cambiar mi respuesta</button>
         </div>
+        <!-- Apagado desde la noche del 9 dic: ninguna respuesta de volumen lleva data-no-califica. Si algún día
+             se vuelve a filtrar por volumen, este es el mensaje (con el regalo) que ve quien no pasa. -->
         <div class="paso no-califica" data-paso="fuera-volumen" hidden>
           <p class="pregunta" id="preguntaFueraVolumen" tabindex="-1">Gracias por contarme</p>
           <p>Por ahora trabajo con empresas a las que les escriben 15 personas o más a la semana preguntando por paneles, por eso no te muestro el calendario. Cuando llegues a ese número, aquí voy a estar.</p>
@@ -734,8 +736,8 @@ vslVideo.addEventListener("ended", () => {
 });
 
 /* ═══════ Cuestionario: 3 preguntas antes del calendario ═══════
-   La 1 y la 3 filtran: el Calendly solo se abre a quien vende paneles y recibe 15 consultas o más a
-   la semana (desde el 9 dic; antes la 3 no bloqueaba). La 2 no bloquea. Las
+   La 1 filtra: solo a quien vende paneles se le abre el Calendly. La 2 y la 3 no bloquean. (La 3 cortó
+   en 15 a la semana solo la tarde del 9 dic: sus mejores clientes habían marcado «menos de 10».) Las
    respuestas viajan escondidas a Calendly en los campos de seguimiento (utm_content "cuestionario",
    utm_term "vende:…;rol:…;volumen:…"), llegan con la reserva y el agente de WhatsApp las lee.
    Al pixel van CuestionarioInicio, Califica y NoCalifica (solo si se aceptaron las cookies). */

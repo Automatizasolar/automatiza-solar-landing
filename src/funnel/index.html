@@ -483,7 +483,8 @@
         <ul>
           <li>Te escriben clientes por WhatsApp preguntando por paneles, y hoy los contestas tú entre instalaciones</li>
           <li>Ya inviertes en que te escriban (anuncios, Instagram, referidos) y quieres que no se pierdan</li>
-          <li>Eres el dueño o socio y decides sin pasar por un comité</li>
+          <li>Tu empresa ya cierra 2 proyectos o más al mes y quieres que ninguna cotización se quede en visto</li>
+          <li>Eres el dueño, o el que decide está en la reunión contigo</li>
         </ul>
       </div>
       <div>
@@ -492,6 +493,7 @@
           <li>Vendes solo proyectos grandes o licitaciones y el WhatsApp no es tu canal de venta</li>
           <li>Prefieres cotizar cada caso a mano y revisar cada mensaje</li>
           <li>Quieres probarlo con datos inventados en vez de tu catálogo de kits</li>
+          <li>Estás arrancando y todavía no te escribe casi nadie: primero necesitas que te escriban</li>
         </ul>
       </div>
     </div>
@@ -538,22 +540,23 @@
     </div>
   </section>
 
-  <!-- 5 + 6 · CUESTIONARIO, FORMULARIO Y CALENDARIO EN EL MISMO FLUJO: 3 preguntas, y a quien vende
-       paneles se le abre el Calendly, que pide los datos y reserva -->
+  <!-- 5 + 6 · CUESTIONARIO, FORMULARIO Y CALENDARIO EN EL MISMO FLUJO: 4 preguntas (desde el 10 dic). El
+       Calendly se abre a empresas solares con 1 año o más y 2 o más proyectos al mes; si decide con un socio
+       u otra persona, antes se compromete a que esa persona esté en la reunión. -->
   <section class="seccion" id="agenda">
     <span class="eyebrow">El último paso</span>
     <h2>Mañana a las 10:47 vuelve a pasar</h2>
-    <p class="entradilla">Alguien va a preguntar cuánto le sale un sistema para su casa, y la diferencia es quién contesta. Respondes 3 preguntas, eliges día y hora y en 45 minutos te digo si esto te sirve, con tu catálogo de kits delante. No tienes que preparar nada.</p>
+    <p class="entradilla">Alguien va a preguntar cuánto le sale un sistema para su casa, y la diferencia es quién contesta. Respondes 4 preguntas, eliges día y hora y en 45 minutos te digo si esto te sirve, con tu catálogo de kits delante. No tienes que preparar nada.</p>
 
     <div class="flujo">
       <div class="flujo-cab">
-        <h3 id="flujoTitulo" data-seccion="Las 3 preguntas">Primero, 3 preguntas rápidas</h3>
-        <p id="flujoTexto">Son 15 segundos. Así llego a la reunión con tu caso pensado.</p>
+        <h3 id="flujoTitulo" data-seccion="Las 4 preguntas">Primero, 4 preguntas rápidas</h3>
+        <p id="flujoTexto">Son 20 segundos. Así llego a la reunión con tu caso pensado.</p>
       </div>
       <div class="cuestionario" id="cuestionario" aria-live="polite">
         <div class="paso" data-paso="1">
-          <p class="paso-num">1 de 3</p>
-          <div class="avance"><i style="width:33.3%"></i></div>
+          <p class="paso-num">1 de 4</p>
+          <div class="avance"><i style="width:25%"></i></div>
           <p class="pregunta" id="pregunta1" tabindex="-1">¿Qué vende tu empresa?</p>
           <div class="opciones" role="group" aria-labelledby="pregunta1">
             <button type="button" class="opcion" data-campo="vende" data-valor="paneles_instalacion">Paneles solares e instalación</button>
@@ -564,39 +567,54 @@
           </div>
         </div>
         <div class="paso" data-paso="2" hidden>
-          <p class="paso-num">2 de 3</p>
-          <div class="avance"><i style="width:66.6%"></i></div>
-          <p class="pregunta" id="pregunta2" tabindex="-1">¿Cuál es tu papel en la empresa?</p>
+          <p class="paso-num">2 de 4</p>
+          <div class="avance"><i style="width:50%"></i></div>
+          <p class="pregunta" id="pregunta2" tabindex="-1">¿Cuánto tiempo lleva tu empresa vendiendo proyectos solares?</p>
           <div class="opciones" role="group" aria-labelledby="pregunta2">
-            <button type="button" class="opcion" data-campo="rol" data-valor="dueno_socio">Dueño o socio</button>
-            <button type="button" class="opcion" data-campo="rol" data-valor="gerente_ventas">Gerente o encargado de ventas</button>
-            <button type="button" class="opcion" data-campo="rol" data-valor="empleado">Asesor o empleado</button>
-            <button type="button" class="opcion" data-campo="rol" data-valor="para_otro">Estoy averiguando para alguien más</button>
+            <button type="button" class="opcion" data-campo="anos" data-valor="menos_1" data-no-califica>Estoy arrancando (menos de 1 año)</button>
+            <button type="button" class="opcion" data-campo="anos" data-valor="1_3">De 1 a 3 años</button>
+            <button type="button" class="opcion" data-campo="anos" data-valor="mas_3">Más de 3 años</button>
           </div>
           <button type="button" class="enlace atras" data-volver="1">← Atrás</button>
         </div>
         <div class="paso" data-paso="3" hidden>
-          <p class="paso-num">3 de 3</p>
-          <div class="avance"><i style="width:100%"></i></div>
-          <p class="pregunta" id="pregunta3" tabindex="-1">Más o menos, ¿cuántas personas te escriben por WhatsApp preguntando por paneles en una semana?</p>
+          <p class="paso-num">3 de 4</p>
+          <div class="avance"><i style="width:75%"></i></div>
+          <p class="pregunta" id="pregunta3" tabindex="-1">En un mes normal, ¿cuántos proyectos o pedidos cierran?</p>
           <div class="opciones" role="group" aria-labelledby="pregunta3">
-            <button type="button" class="opcion" data-campo="volumen" data-valor="menos_10">Menos de 10</button>
-            <button type="button" class="opcion" data-campo="volumen" data-valor="10_30">10 a 30</button>
-            <button type="button" class="opcion" data-campo="volumen" data-valor="30_100">30 a 100</button>
-            <button type="button" class="opcion" data-campo="volumen" data-valor="mas_100">Más de 100</button>
+            <button type="button" class="opcion" data-campo="proyectos" data-valor="0_1" data-no-califica>0 a 1</button>
+            <button type="button" class="opcion" data-campo="proyectos" data-valor="2_4">2 a 4</button>
+            <button type="button" class="opcion" data-campo="proyectos" data-valor="5_10">5 a 10</button>
+            <button type="button" class="opcion" data-campo="proyectos" data-valor="mas_10">Más de 10</button>
           </div>
           <button type="button" class="enlace atras" data-volver="2">← Atrás</button>
+        </div>
+        <div class="paso" data-paso="4" hidden>
+          <p class="paso-num">4 de 4</p>
+          <div class="avance"><i style="width:100%"></i></div>
+          <p class="pregunta" id="pregunta4" tabindex="-1">¿Quién decide si se contrata algo así?</p>
+          <div class="opciones" role="group" aria-labelledby="pregunta4">
+            <button type="button" class="opcion" data-campo="decide" data-valor="yo">Yo, soy el dueño</button>
+            <button type="button" class="opcion" data-campo="decide" data-valor="con_socio">Lo decido con mi socio</button>
+            <button type="button" class="opcion" data-campo="decide" data-valor="otra_persona">Lo decide otra persona</button>
+          </div>
+          <button type="button" class="enlace atras" data-volver="3">← Atrás</button>
+        </div>
+        <div class="paso" data-paso="decisor" hidden>
+          <p class="pregunta" id="preguntaDecisor" tabindex="-1">Una cosa antes del calendario</p>
+          <p id="textoDecisor">En la reunión vemos tu caso y se decide, así que elige una hora en la que tu socio también pueda conectarse. Si falta quien decide, la movemos para otro día.</p>
+          <button type="button" class="opcion" id="botonDecisor">Listo, vamos a estar los dos</button>
+          <button type="button" class="enlace atras" data-volver="4">← Atrás</button>
         </div>
         <div class="paso no-califica" data-paso="fuera" hidden>
           <p class="pregunta" id="preguntaFuera" tabindex="-1">Gracias por contarme</p>
           <p>Por ahora trabajo solo con empresas que venden paneles solares, por eso no te muestro el calendario. Si eso cambia, aquí voy a estar.</p>
           <button type="button" class="enlace atras" data-volver="1">Cambiar mi respuesta</button>
         </div>
-        <!-- Apagado desde la noche del 9 dic: ninguna respuesta de volumen lleva data-no-califica. Si algún día
-             se vuelve a filtrar por volumen, este es el mensaje (con el regalo) que ve quien no pasa. -->
-        <div class="paso no-califica" data-paso="fuera-volumen" hidden>
-          <p class="pregunta" id="preguntaFueraVolumen" tabindex="-1">Gracias por contarme</p>
-          <p>Por ahora trabajo con empresas a las que les escriben 15 personas o más a la semana preguntando por paneles, por eso no te muestro el calendario. Cuando llegues a ese número, aquí voy a estar.</p>
+        <!-- Desde el 10 dic: lo ve quien lleva menos de 1 año o cierra 0 a 1 proyectos al mes. -->
+        <div class="paso no-califica" data-paso="fuera-arranque" hidden>
+          <p class="pregunta" id="preguntaFueraArranque" tabindex="-1">Gracias por contarme</p>
+          <p>Hoy trabajo con empresas que ya cierran 2 proyectos o más al mes, por eso no te muestro el calendario. El agente sirve cuando ya te escribe mucha gente y no alcanzas a contestar; cuando estás arrancando, lo primero es que te escriban. Cuando llegues ahí, aquí voy a estar.</p>
           <div class="regalo">
             <p class="regalo-tit">Mientras tanto, gratis: 3 cosas que puedes dejar listas hoy en WhatsApp Business</p>
             <ol>
@@ -607,7 +625,7 @@
             <p class="regalo-pie">Las tres están en Herramientas para la empresa, dentro de la app de WhatsApp Business.</p>
             <a class="regalo-ig" href="https://www.instagram.com/alejandropiedrahita.ia/" target="_blank" rel="noopener">Ver cómo lo hago en Instagram</a>
           </div>
-          <button type="button" class="enlace atras" data-volver="3">Cambiar mi respuesta</button>
+          <button type="button" class="enlace atras" id="volverArranque" data-volver="2">Cambiar mi respuesta</button>
         </div>
       </div>
       <div class="calendario" id="calendario" hidden>
@@ -735,11 +753,17 @@ vslVideo.addEventListener("ended", () => {
   window.fbq?.("trackCustom", "VSLProgreso", { porcentaje: 100 });
 });
 
-/* ═══════ Cuestionario: 3 preguntas antes del calendario ═══════
-   La 1 filtra: solo a quien vende paneles se le abre el Calendly. La 2 y la 3 no bloquean. (La 3 cortó
-   en 15 a la semana solo la tarde del 9 dic: sus mejores clientes habían marcado «menos de 10».) Las
-   respuestas viajan escondidas a Calendly en los campos de seguimiento (utm_content "cuestionario",
-   utm_term "vende:…;rol:…;volumen:…"), llegan con la reserva y el agente de WhatsApp las lee.
+/* ═══════ Cuestionario: 4 preguntas antes del calendario (desde el 10 dic) ═══════
+   Por qué: del 14 oct al 10 dic, 61 reservas y 0 pagos. Los 6 casi cierres eran empresas con años vendiendo;
+   las que arrancaban dieron 0, y con el que decide ausente de la llamada hubo 0 cierres en 9 casos. La pregunta
+   vieja de «consultas por semana» no medía el tamaño real (sus mejores prospectos marcaron «menos de 10»).
+   · 1 qué vende: solo empresas solares (igual que antes).
+   · 2 años vendiendo: «menos de 1» no ve el calendario.
+   · 3 proyectos o pedidos al mes: «0 a 1» no ve el calendario.
+   · 4 quién decide: si es con un socio u otra persona, antes de abrir el calendario se compromete a que esté.
+   Quien no pasa ve el regalo (3 cosas de WhatsApp Business) y el enlace a Instagram.
+   Las respuestas viajan escondidas a Calendly en los campos de seguimiento (utm_content "cuestionario",
+   utm_term "vende:…;anos:…;proyectos:…;decide:…"), llegan con la reserva y el agente de WhatsApp las lee.
    Al pixel van CuestionarioInicio, Califica y NoCalifica (solo si se aceptaron las cookies). */
 const respuestas = {};
 let cuestionarioEmpezado = false;
@@ -755,19 +779,34 @@ function califica(){
   $("calendario").hidden = false;
   arrancaCalendly();
 }
-document.querySelectorAll("#cuestionario .opcion").forEach(b => b.addEventListener("click", () => {
+document.querySelectorAll("#cuestionario .opcion[data-campo]").forEach(b => b.addEventListener("click", () => {
   const { campo, valor } = b.dataset;
   respuestas[campo] = valor;
   window.fbq?.("trackCustom", "RespuestaCuestionario", { campo, valor });
   if (!cuestionarioEmpezado){ cuestionarioEmpezado = true; window.fbq?.("trackCustom", "CuestionarioInicio"); }
   if ("noCalifica" in b.dataset){
     window.fbq?.("trackCustom", "NoCalifica", { [campo]: valor });
-    muestraPaso(campo === "volumen" ? "fuera-volumen" : "fuera");
+    if (campo === "vende") return muestraPaso("fuera");
+    $("volverArranque").dataset.volver = campo === "anos" ? "2" : "3";
+    muestraPaso("fuera-arranque");
   }
   else if (campo === "vende") muestraPaso(2);
-  else if (campo === "rol") muestraPaso(3);
-  else califica();
+  else if (campo === "anos") muestraPaso(3);
+  else if (campo === "proyectos") muestraPaso(4);
+  else if (valor === "yo") califica();
+  else {
+    const socio = valor === "con_socio";
+    $("textoDecisor").textContent = socio
+      ? "En la reunión vemos tu caso y se decide, así que elige una hora en la que tu socio también pueda conectarse. Si falta quien decide, la movemos para otro día."
+      : "En la reunión vemos tu caso y se decide, así que elige una hora en la que la persona que decide también pueda conectarse. Si falta, la movemos para otro día.";
+    $("botonDecisor").textContent = socio ? "Listo, vamos a estar los dos" : "Listo, va a estar";
+    muestraPaso("decisor");
+  }
 }));
+$("botonDecisor").addEventListener("click", () => {
+  window.fbq?.("trackCustom", "DecisorConfirmado", { decide: respuestas.decide });
+  califica();
+});
 document.querySelectorAll("#cuestionario [data-volver]").forEach(b => b.addEventListener("click", () => muestraPaso(b.dataset.volver)));
 
 /* ═══════ Calendly: formulario y calendario en el mismo flujo ═══════

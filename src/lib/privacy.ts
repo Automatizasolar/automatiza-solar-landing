@@ -38,7 +38,7 @@ export const privacy = {
     {
       h: "Medición de anuncios",
       p: [
-        "Cuando reservas, le aviso a Meta que hubo una reserva y, después, si llegaste a la llamada, si te mandé una propuesta y si contrataste, con su valor. Le mando tu correo, tu número y tu nombre cifrados (Meta no los ve escritos: solo los usa para saber si viste uno de mis anuncios), lo que respondiste en las 3 preguntas y datos técnicos de tu navegador, como la dirección IP y el clic del anuncio. Esto hace parte de la reserva, así que pasa aunque no aceptes las cookies. Si no quieres que siga pasando con tus datos, escríbeme y lo dejo de hacer.",
+        "Cuando reservas, le aviso a Meta que hubo una reserva y, después, si llegaste a la llamada, si te mandé una propuesta y si contrataste, con su valor. Le mando tu correo, tu número y tu nombre cifrados (Meta no los ve escritos: solo los usa para saber si viste uno de mis anuncios), lo que respondiste en el cuestionario y datos técnicos de tu navegador, como la dirección IP y el clic del anuncio. Esto hace parte de la reserva, así que pasa aunque no aceptes las cookies. Si no quieres que siga pasando con tus datos, escríbeme y lo dejo de hacer.",
       ],
     },
     {

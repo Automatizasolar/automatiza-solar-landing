@@ -483,7 +483,7 @@
         <ul>
           <li>Te escriben clientes por WhatsApp preguntando por paneles, y hoy los contestas tú entre instalaciones</li>
           <li>Ya inviertes en que te escriban (anuncios, Instagram, referidos) y quieres que no se pierdan</li>
-          <li>Tu empresa ya cierra 2 proyectos o más al mes y quieres que ninguna cotización se quede en visto</li>
+          <li>Ya te escriben 5 personas nuevas o más al día, o cierras 5 proyectos o más al mes, y no quieres que ninguna cotización se quede en visto</li>
         </ul>
       </div>
       <div>
@@ -539,23 +539,24 @@
     </div>
   </section>
 
-  <!-- 5 + 6 · CUESTIONARIO, FORMULARIO Y CALENDARIO EN EL MISMO FLUJO: 4 preguntas (desde el 10 dic). El
-       Calendly se abre a empresas solares con 1 año o más y 2 o más proyectos al mes; la pregunta de quién
-       decide no bloquea: si es con un socio, se cuadra una segunda reunión. -->
+  <!-- 5 + 6 · CUESTIONARIO, FORMULARIO Y CALENDARIO EN EL MISMO FLUJO: 5 preguntas (desde el 11 dic). El
+       Calendly se abre a empresas solares con 1 año o más y con movimiento: 5 o más personas nuevas
+       escribiendo al día, o 5 o más proyectos cerrados al mes. La pregunta de quién decide no bloquea: si es
+       con un socio, se cuadra una segunda reunión. -->
   <section class="seccion" id="agenda">
     <span class="eyebrow">El último paso</span>
     <h2>Mañana a las 10:47 vuelve a pasar</h2>
-    <p class="entradilla">Alguien va a preguntar cuánto le sale un sistema para su casa, y la diferencia es quién contesta. Respondes 4 preguntas, eliges día y hora y en 45 minutos te digo si esto te sirve, con tu catálogo de kits delante. No tienes que preparar nada.</p>
+    <p class="entradilla">Alguien va a preguntar cuánto le sale un sistema para su casa, y la diferencia es quién contesta. Respondes 5 preguntas, eliges día y hora y en 45 minutos te digo si esto te sirve, con tu catálogo de kits delante. No tienes que preparar nada.</p>
 
     <div class="flujo">
       <div class="flujo-cab">
-        <h3 id="flujoTitulo" data-seccion="Las 4 preguntas">Primero, 4 preguntas rápidas</h3>
-        <p id="flujoTexto">Son 20 segundos. Así llego a la reunión con tu caso pensado.</p>
+        <h3 id="flujoTitulo" data-seccion="Las 5 preguntas">Primero, 5 preguntas rápidas</h3>
+        <p id="flujoTexto">Son 30 segundos. Así llego a la reunión con tu caso pensado.</p>
       </div>
       <div class="cuestionario" id="cuestionario" aria-live="polite">
         <div class="paso" data-paso="1">
-          <p class="paso-num">1 de 4</p>
-          <div class="avance"><i style="width:25%"></i></div>
+          <p class="paso-num">1 de 5</p>
+          <div class="avance"><i style="width:20%"></i></div>
           <p class="pregunta" id="pregunta1" tabindex="-1">¿Qué vende tu empresa?</p>
           <div class="opciones" role="group" aria-labelledby="pregunta1">
             <button type="button" class="opcion" data-campo="vende" data-valor="paneles_instalacion">Paneles solares e instalación</button>
@@ -566,8 +567,8 @@
           </div>
         </div>
         <div class="paso" data-paso="2" hidden>
-          <p class="paso-num">2 de 4</p>
-          <div class="avance"><i style="width:50%"></i></div>
+          <p class="paso-num">2 de 5</p>
+          <div class="avance"><i style="width:40%"></i></div>
           <p class="pregunta" id="pregunta2" tabindex="-1">¿Cuánto tiempo lleva tu empresa vendiendo proyectos solares?</p>
           <div class="opciones" role="group" aria-labelledby="pregunta2">
             <button type="button" class="opcion" data-campo="anos" data-valor="menos_1" data-no-califica>Estoy arrancando (menos de 1 año)</button>
@@ -577,37 +578,50 @@
           <button type="button" class="enlace atras" data-volver="1">← Atrás</button>
         </div>
         <div class="paso" data-paso="3" hidden>
-          <p class="paso-num">3 de 4</p>
-          <div class="avance"><i style="width:75%"></i></div>
-          <p class="pregunta" id="pregunta3" tabindex="-1">En un mes normal, ¿cuántos proyectos o pedidos cierran?</p>
+          <p class="paso-num">3 de 5</p>
+          <div class="avance"><i style="width:60%"></i></div>
+          <p class="pregunta" id="pregunta3" tabindex="-1">En un día normal, ¿cuántas personas nuevas les escriben por WhatsApp preguntando por paneles o equipos?</p>
           <div class="opciones" role="group" aria-labelledby="pregunta3">
-            <button type="button" class="opcion" data-campo="proyectos" data-valor="0_1" data-no-califica>0 a 1</button>
-            <button type="button" class="opcion" data-campo="proyectos" data-valor="2_4">2 a 4</button>
-            <button type="button" class="opcion" data-campo="proyectos" data-valor="5_10">5 a 10</button>
-            <button type="button" class="opcion" data-campo="proyectos" data-valor="mas_10">Más de 10</button>
+            <button type="button" class="opcion" data-campo="mensajes" data-valor="menos_5">Menos de 5</button>
+            <button type="button" class="opcion" data-campo="mensajes" data-valor="5_10">5 a 10</button>
+            <button type="button" class="opcion" data-campo="mensajes" data-valor="10_30">10 a 30</button>
+            <button type="button" class="opcion" data-campo="mensajes" data-valor="mas_30">Más de 30</button>
           </div>
           <button type="button" class="enlace atras" data-volver="2">← Atrás</button>
         </div>
         <div class="paso" data-paso="4" hidden>
-          <p class="paso-num">4 de 4</p>
-          <div class="avance"><i style="width:100%"></i></div>
-          <p class="pregunta" id="pregunta4" tabindex="-1">¿Quién decide si se contrata algo así?</p>
+          <p class="paso-num">4 de 5</p>
+          <div class="avance"><i style="width:80%"></i></div>
+          <p class="pregunta" id="pregunta4" tabindex="-1">En un mes normal, ¿cuántos proyectos o pedidos cierran?</p>
           <div class="opciones" role="group" aria-labelledby="pregunta4">
+            <button type="button" class="opcion" data-campo="proyectos" data-valor="0_1">0 a 1</button>
+            <button type="button" class="opcion" data-campo="proyectos" data-valor="2_4">2 a 4</button>
+            <button type="button" class="opcion" data-campo="proyectos" data-valor="5_10">5 a 10</button>
+            <button type="button" class="opcion" data-campo="proyectos" data-valor="mas_10">Más de 10</button>
+          </div>
+          <button type="button" class="enlace atras" data-volver="3">← Atrás</button>
+        </div>
+        <div class="paso" data-paso="5" hidden>
+          <p class="paso-num">5 de 5</p>
+          <div class="avance"><i style="width:100%"></i></div>
+          <p class="pregunta" id="pregunta5" tabindex="-1">¿Quién decide si se contrata algo así?</p>
+          <div class="opciones" role="group" aria-labelledby="pregunta5">
             <button type="button" class="opcion" data-campo="decide" data-valor="yo">Yo, soy el dueño</button>
             <button type="button" class="opcion" data-campo="decide" data-valor="con_socio">Lo decido con mi socio</button>
             <button type="button" class="opcion" data-campo="decide" data-valor="otra_persona">Lo decide otra persona</button>
           </div>
-          <button type="button" class="enlace atras" data-volver="3">← Atrás</button>
+          <button type="button" class="enlace atras" data-volver="4">← Atrás</button>
         </div>
         <div class="paso no-califica" data-paso="fuera" hidden>
           <p class="pregunta" id="preguntaFuera" tabindex="-1">Gracias por contarme</p>
           <p>Por ahora trabajo solo con empresas que venden paneles solares, por eso no te muestro el calendario. Si eso cambia, aquí voy a estar.</p>
           <button type="button" class="enlace atras" data-volver="1">Cambiar mi respuesta</button>
         </div>
-        <!-- Desde el 10 dic: lo ve quien lleva menos de 1 año o cierra 0 a 1 proyectos al mes. -->
+        <!-- Desde el 11 dic: lo ve quien lleva menos de 1 año, o quien recibe menos de 5 personas nuevas al día y
+             cierra menos de 5 proyectos al mes. -->
         <div class="paso no-califica" data-paso="fuera-arranque" hidden>
           <p class="pregunta" id="preguntaFueraArranque" tabindex="-1">Gracias por contarme</p>
-          <p>Hoy trabajo con empresas que ya cierran 2 proyectos o más al mes, por eso no te muestro el calendario. El agente sirve cuando ya te escribe mucha gente y no alcanzas a contestar; cuando estás arrancando, lo primero es que te escriban. Cuando llegues ahí, aquí voy a estar.</p>
+          <p>Hoy trabajo con empresas que ya tienen movimiento: 5 personas nuevas o más escribiendo al día, o 5 proyectos o más cerrados al mes. Por eso no te muestro el calendario. El agente sirve cuando ya te escribe mucha gente y no alcanzas a contestar; si hoy te escriben pocos, lo primero es que te escriban más. Cuando llegues ahí, aquí voy a estar.</p>
           <div class="regalo">
             <p class="regalo-tit">Mientras tanto, gratis: 3 cosas que puedes dejar listas hoy en WhatsApp Business</p>
             <ol>
@@ -666,7 +680,7 @@
     <h4>Quién más los toca</h4>
     <p>La agenda funciona con Calendly, que guarda la reserva por encargo mío; la web y mi asistente de WhatsApp están alojados en Vercel, y Meta (Facebook e Instagram) recibe los datos de medición que explico abajo. Todos tienen sus servidores fuera de Colombia. Al reservar autorizas que tus datos se traten ahí con estas finalidades.</p>
     <h4>Medición de anuncios</h4>
-    <p>Cuando reservas, le aviso a Meta que hubo una reserva y, después, si llegaste a la llamada, si te mandé una propuesta y si contrataste, con su valor. Le mando tu correo, tu número y tu nombre cifrados (Meta no los ve escritos: solo los usa para saber si viste uno de mis anuncios), lo que respondiste en las 3 preguntas y datos técnicos de tu navegador, como la dirección IP y el clic del anuncio. Esto hace parte de la reserva, así que pasa aunque no aceptes las cookies. Si no quieres que siga pasando con tus datos, escríbeme y lo dejo de hacer.</p>
+    <p>Cuando reservas, le aviso a Meta que hubo una reserva y, después, si llegaste a la llamada, si te mandé una propuesta y si contrataste, con su valor. Le mando tu correo, tu número y tu nombre cifrados (Meta no los ve escritos: solo los usa para saber si viste uno de mis anuncios), lo que respondiste en el cuestionario y datos técnicos de tu navegador, como la dirección IP y el clic del anuncio. Esto hace parte de la reserva, así que pasa aunque no aceptes las cookies. Si no quieres que siga pasando con tus datos, escríbeme y lo dejo de hacer.</p>
     <h4>Cookies</h4>
     <p>Si aceptas las cookies, la página además carga el pixel de Meta, que mide las visitas y qué partes de la página miras y tocas. Si no aceptas, el pixel no se carga y la página funciona igual. Puedes cambiar tu decisión cuando quieras en «Preferencias de cookies», al pie de la página. Aparte, Vercel (donde está alojada la página) cuenta las visitas sin cookies y sin guardar datos que te identifiquen: solo cuántas personas entran, desde qué tipo de aparato y de dónde llegan.</p>
     <h4>Cuánto tiempo los guardo</h4>
@@ -746,19 +760,24 @@ vslVideo.addEventListener("ended", () => {
   window.fbq?.("trackCustom", "VSLProgreso", { porcentaje: 100 });
 });
 
-/* ═══════ Cuestionario: 4 preguntas antes del calendario (desde el 10 dic) ═══════
+/* ═══════ Cuestionario: 5 preguntas antes del calendario (desde el 11 dic) ═══════
    Por qué: del 14 oct al 10 dic, 61 reservas y 0 pagos. Los 6 casi cierres eran empresas con años vendiendo;
    las que arrancaban dieron 0, y con el que decide ausente de la llamada hubo 0 cierres en 9 casos. La pregunta
    vieja de «consultas por semana» no medía el tamaño real (sus mejores prospectos marcaron «menos de 10»).
    · 1 qué vende: solo empresas solares (igual que antes).
    · 2 años vendiendo: «menos de 1» no ve el calendario.
-   · 3 proyectos o pedidos al mes: «0 a 1» no ve el calendario.
-   · 4 quién decide: cualquier respuesta abre el calendario. Si decide con un socio u otra persona, la respuesta
+   · 3 personas nuevas que escriben al día y 4 proyectos o pedidos al mes (11 dic, su pedido: «empresas grandes o
+     con buen tráfico de mensajes, que no sea nadie que esté empezando»). Se pregunta por día porque por semana
+     sus mejores prospectos marcaban de menos (Gilberto: «menos de 10 a la semana», y en la llamada 8–12 al día).
+     Pasa quien tiene MENSAJES_OK o PROYECTOS_OK; si no tiene ninguno de los dos, no ve el calendario.
+   · 5 quién decide: cualquier respuesta abre el calendario. Si decide con un socio u otra persona, la respuesta
      llega con la reserva y se cuadra una segunda reunión con quien decide (su decisión del 10 dic, noche).
    Quien no pasa ve el regalo (3 cosas de WhatsApp Business) y el enlace a Instagram.
    Las respuestas viajan escondidas a Calendly en los campos de seguimiento (utm_content "cuestionario",
-   utm_term "vende:…;anos:…;proyectos:…;decide:…"), llegan con la reserva y el agente de WhatsApp las lee.
+   utm_term "vende:…;anos:…;mensajes:…;proyectos:…;decide:…"), llegan con la reserva y el agente de WhatsApp las lee.
    Al pixel van CuestionarioInicio, Califica y NoCalifica (solo si se aceptaron las cookies). */
+const MENSAJES_OK = new Set(["5_10", "10_30", "mas_30"]);  // 5 o más personas nuevas al día
+const PROYECTOS_OK = new Set(["5_10", "mas_10"]);          // 5 o más proyectos o pedidos al mes
 const respuestas = {};
 let cuestionarioEmpezado = false;
 function muestraPaso(paso){
@@ -781,12 +800,18 @@ document.querySelectorAll("#cuestionario .opcion[data-campo]").forEach(b => b.ad
   if ("noCalifica" in b.dataset){
     window.fbq?.("trackCustom", "NoCalifica", { [campo]: valor });
     if (campo === "vende") return muestraPaso("fuera");
-    $("volverArranque").dataset.volver = campo === "anos" ? "2" : "3";
+    $("volverArranque").dataset.volver = "2";
     muestraPaso("fuera-arranque");
   }
   else if (campo === "vende") muestraPaso(2);
   else if (campo === "anos") muestraPaso(3);
-  else if (campo === "proyectos") muestraPaso(4);
+  else if (campo === "mensajes") muestraPaso(4);
+  else if (campo === "proyectos"){
+    if (MENSAJES_OK.has(respuestas.mensajes) || PROYECTOS_OK.has(valor)) return muestraPaso(5);
+    window.fbq?.("trackCustom", "NoCalifica", { mensajes: respuestas.mensajes, proyectos: valor });
+    $("volverArranque").dataset.volver = "3";
+    muestraPaso("fuera-arranque");
+  }
   else califica();
 }));
 document.querySelectorAll("#cuestionario [data-volver]").forEach(b => b.addEventListener("click", () => muestraPaso(b.dataset.volver)));

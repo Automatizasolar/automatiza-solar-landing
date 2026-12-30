@@ -170,10 +170,14 @@ export function cifrasInventadas(respuesta: string[], mensajes: Mensaje[]): numb
 
 // ── La llamada a Claude ──
 
+/** En Vercel la clave quedó guardada como «Chat_pagina» (30 dic); también sirve con el nombre de siempre. */
+const clave = () => (process.env.ANTHROPIC_API_KEY || process.env.Chat_pagina || "").trim();
+
 let cliente: Anthropic | undefined;
 function claude() {
   const espacio = process.env.ANTHROPIC_WORKSPACE_ID;
   cliente ??= new Anthropic({
+    apiKey: clave(),
     timeout: 20_000,
     maxRetries: 1,
     ...(espacio ? { defaultHeaders: { "anthropic-workspace-id": espacio } } : {}),
@@ -181,7 +185,7 @@ function claude() {
   return cliente;
 }
 
-export const estaViva = () => Boolean(process.env.ANTHROPIC_API_KEY) && process.env.PRUEBA_EN_VIVO !== "no";
+export const estaViva = () => Boolean(clave()) && process.env.PRUEBA_EN_VIVO !== "no";
 
 async function pregunta(mensajes: Mensaje[], aviso?: string): Promise<Salida> {
   const r = await claude().messages.create({

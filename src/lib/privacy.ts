@@ -9,7 +9,7 @@ import { site } from "./site";
  */
 export const privacy = {
   title: "Política de tratamiento de datos personales",
-  updated: "9 de diciembre de 2026",
+  updated: "29 de diciembre de 2026",
   sections: [
     {
       h: "Quién trata tus datos",
@@ -33,6 +33,12 @@ export const privacy = {
       h: "Quién más los toca",
       p: [
         "La agenda funciona con Calendly, que guarda la reserva por encargo mío; la web y mi asistente de WhatsApp están alojados en Vercel, y Meta (Facebook e Instagram) recibe los datos de medición que explico abajo. Todos tienen sus servidores fuera de Colombia. Al reservar autorizas que tus datos se traten ahí con estas finalidades.",
+      ],
+    },
+    {
+      h: "El chat de prueba",
+      p: [
+        "Lo que escribes en el chat de prueba de la página lo contesta Claude, la inteligencia artificial de Anthropic, que tiene sus servidores fuera de Colombia y puede conservarlo por un tiempo limitado según sus condiciones. Yo no lo guardo ni lo uso para contactarte. No hace falta que pongas tu nombre ni datos reales.",
       ],
     },
     {
